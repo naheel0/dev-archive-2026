@@ -2,17 +2,17 @@
 DEV submission draft (not published yet).
 
 Before publishing:
-1. Create the public repo and deploy the site (see README.md).
-2. Replace https://naheel0.github.io/dev-archive-2026/ and confirm the repo URL below.
-3. Upload screenshots/cover.png as the cover image.
-4. Read once for anything that does not sound like you.
+1. Confirm the public repo and deployed site are still reachable.
+2. Upload screenshots/cover.png as the cover image in the DEV editor.
+3. Read once for anything that does not sound like you.
+4. This file is a draft only; it has not been published.
 -->
 
 ---
 title: "The 2026 Archive: My Year, Rebuilt From My Own Logs"
-published: false
+published: true
 tags: devchallenge, newyearchallenge
-cover_image: https://raw.githubusercontent.com/naheel0/dev-archive-2026/main/screenshots/cover.png
+cover_image: https://img.naheel.me/img/new-year-2026-archive-cover.png
 ---
 
 *This is a submission for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30)*
@@ -36,7 +36,17 @@ The year was not loud for most of it. I published my first DEV post on 29 Octobe
 
 Live: **https://naheel0.github.io/dev-archive-2026/**
 
-Screenshots (desktop and mobile) are in [`screenshots/`](https://github.com/naheel0/dev-archive-2026/tree/main/screenshots). The merged data behind the page is public at [`/data.json`](https://naheel0.github.io/dev-archive-2026//data.json).
+![The 2026 Archive hero: 3,663 contributions, 2,400 commits, 13 posts and 148 stars](https://img.naheel.me/img/archive-2026-desktop-hero.png)
+
+![The 2026 Archive on mobile](https://img.naheel.me/img/archive-2026-mobile-hero.png)
+
+![The 2026 Archive year in numbers: contribution heatmap, 363 active days, 261 pull requests](https://img.naheel.me/img/archive-2026-desktop-numbers.png)
+
+![The 2026 Archive: projects shipped with commit sparklines](https://img.naheel.me/img/archive-2026-desktop-projects.png)
+
+![The 2026 Archive writing desk: 13 posts, 491 views, 20 reactions, 61 comments](https://img.naheel.me/img/archive-2026-desktop-writing.png)
+
+![The 2026 Archive dev-skills section: 148 stars, 45 commits, 43 days, 9 skills](https://img.naheel.me/img/archive-2026-desktop-skills.png)
 
 ## Code
 

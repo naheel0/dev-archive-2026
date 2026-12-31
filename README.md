@@ -6,7 +6,7 @@ Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/c
 
 **Submission post:** [The 2026 Archive: My Year, Rebuilt From My Own Logs](https://dev.to/naheel0/the-2026-archive-my-year-rebuilt-from-my-own-logs-2k48)
 
-> **Live:** https://naheel0.github.io/dev-archive-2026/
+> **Live:** https://archive.naheel.me/ (mirror: https://naheel0.github.io/dev-archive-2026/)
 
 ![The 2026 Archive](screenshots/cover.png)
 
@@ -87,7 +87,7 @@ The featured five projects, the twelve month notes and the 2027 goals live in `c
 2. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. The included workflow builds, checks and deploys `site/` on every push.
 
-The site uses relative paths, so it works at `https://<user>.github.io/<repo>/`. If you deploy to a custom domain or a different repository name, update the `og:image` URL in the `HTML_TEMPLATE` at the bottom of `scripts/build.py` and rebuild.
+The site uses relative paths, so it works at both `https://archive.naheel.me/` and `https://naheel0.github.io/dev-archive-2026/`. The `og:image` URL in the `HTML_TEMPLATE` at the bottom of `scripts/build.py` points at the custom domain; update it there and rebuild if the domain changes.
 
 ### Any static host
 
