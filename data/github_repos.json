@@ -1,0 +1,443 @@
+[
+ {
+  "name": "dev-skills",
+  "description": "Agent skills for developers who publish on DEV.to: draft in your voice, strip machine tells, and change a tactic only after ten audited posts.",
+  "html_url": "https://github.com/naheel0/dev-skills",
+  "homepage": "https://dev-skills.naheel.me",
+  "language": "Python",
+  "stars": 148,
+  "forks": 1,
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-writing",
+   "blogging",
+   "claude-code",
+   "claude-skills",
+   "content-creation",
+   "copilot",
+   "developer-tools",
+   "devrel",
+   "devto",
+   "opencode",
+   "technical-writing",
+   "writing"
+  ],
+  "created": "2026-11-18",
+  "pushed": "2026-12-31"
+ },
+ {
+  "name": "portfolio",
+  "description": "Personal portfolio showcasing my projects, skills, and experience in software development.",
+  "html_url": "https://github.com/naheel0/portfolio",
+  "homepage": "https://naheel.me/",
+  "language": "TypeScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "css",
+   "frontend",
+   "nextjs",
+   "personal-websites",
+   "portfolio",
+   "web-development"
+  ],
+  "created": "2025-10-11",
+  "pushed": "2026-12-30"
+ },
+ {
+  "name": "FarmClaim",
+  "description": "AI-powered crop insurance & claim platform. Farmers file claims with photos; Gemini vision + historical weather data verify damage automatically. ASP.NET Core + Next.js.",
+  "html_url": "https://github.com/naheel0/FarmClaim",
+  "homepage": "https://farmclaim.naheel.me",
+  "language": "C#",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "asp-dot-net",
+   "clean-architecture",
+   "crop-insurance",
+   "docker",
+   "entity-framework-core",
+   "google-gemini",
+   "hangfire",
+   "nextjs",
+   "signalr",
+   "sql-server",
+   "tailwindcss",
+   "typescript"
+  ],
+  "created": "2026-07-11",
+  "pushed": "2026-12-27"
+ },
+ {
+  "name": "molt",
+  "description": "Your agent forgets. Molt remembers why. An evidence-backed memory lifecycle skill for OpenClaw: audit sessions, archive transcripts, HANDOFF.md handoffs, and a user-approved scar ledger learned from corrections.",
+  "html_url": "https://github.com/naheel0/molt",
+  "homepage": "",
+  "language": "Python",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "ai-agents",
+   "cli",
+   "devchallenge",
+   "memory",
+   "openclaw",
+   "python"
+  ],
+  "created": "2026-12-19",
+  "pushed": "2026-12-25"
+ },
+ {
+  "name": "GameHub-fullstack",
+  "description": "Full-stack GameHub application built with React frontend and ASP.NET Core Web API backend using Entity Framework Core with SQL Server database.",
+  "html_url": "https://github.com/naheel0/GameHub-fullstack",
+  "homepage": "gamehub.naheel.me",
+  "language": "TypeScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "asp-net",
+   "csharp",
+   "entity-framework",
+   "javascript",
+   "react",
+   "sql-server",
+   "tailwindcss"
+  ],
+  "created": "2026-05-01",
+  "pushed": "2026-12-16"
+ },
+ {
+  "name": "naheel0",
+  "description": "About Me",
+  "html_url": "https://github.com/naheel0/naheel0",
+  "homepage": "",
+  "language": "",
+  "stars": 2,
+  "forks": 0,
+  "topics": [
+   "about-me",
+   "github-aboutme",
+   "special-repository"
+  ],
+  "created": "2025-11-01",
+  "pushed": "2026-12-14"
+ },
+ {
+  "name": "leet-code-solution",
+  "description": "A collection of my LeetCode problem solutions with clean code, explanations, and optimized approaches.",
+  "html_url": "https://github.com/naheel0/leet-code-solution",
+  "homepage": "",
+  "language": "JavaScript",
+  "stars": 5,
+  "forks": 2,
+  "topics": [
+   "csharp",
+   "javascript",
+   "leetcode-solutions",
+   "problem-solving"
+  ],
+  "created": "2025-09-12",
+  "pushed": "2026-12-06"
+ },
+ {
+  "name": "job-mail-tracker",
+  "description": "Local-first job-hunt email tracker: stdlib Python + any OpenAI-compatible LLM classifies your Gmail into an application tracker (CSV) with a double-click static dashboard",
+  "html_url": "https://github.com/naheel0/job-mail-tracker",
+  "homepage": "",
+  "language": "Python",
+  "stars": 0,
+  "forks": 0,
+  "topics": [],
+  "created": "2026-10-29",
+  "pushed": "2026-10-29"
+ },
+ {
+  "name": "inventory-purchase-form",
+  "description": "Purchase and inventory management app - React + Vite frontend, .NET Web API backend with clean architecture. Tracks products, suppliers, taxes, purchases and stock.",
+  "html_url": "https://github.com/naheel0/inventory-purchase-form",
+  "homepage": "",
+  "language": "C#",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "clean-architecture",
+   "dotnet",
+   "inventory-management",
+   "purchase-orders",
+   "react",
+   "vite",
+   "web-api"
+  ],
+  "created": "2026-09-16",
+  "pushed": "2026-09-16"
+ },
+ {
+  "name": "ADO.NET-Task",
+  "description": "Small ASP.NET Core Web API with a Students CRUD controller - practice for routing, models and controllers.",
+  "html_url": "https://github.com/naheel0/ADO.NET-Task",
+  "homepage": "",
+  "language": "C#",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "asp-dot-net",
+   "csharp",
+   "dotnet",
+   "rest-api",
+   "web-api"
+  ],
+  "created": "2026-03-19",
+  "pushed": "2026-03-27"
+ },
+ {
+  "name": "SQL-Task",
+  "description": "SQL Server practice scripts: database and table creation, foreign keys, inserts and query exercises.",
+  "html_url": "https://github.com/naheel0/SQL-Task",
+  "homepage": "",
+  "language": "TSQL",
+  "stars": 1,
+  "forks": 1,
+  "topics": [
+   "ms-sql-server",
+   "sql",
+   "sql-server"
+  ],
+  "created": "2026-03-12",
+  "pushed": "2026-03-16"
+ },
+ {
+  "name": ".Net-Task",
+  "description": "Collection of C# practice tasks: OOP console apps and several small Web APIs with controllers, services and auth.",
+  "html_url": "https://github.com/naheel0/.Net-Task",
+  "homepage": "",
+  "language": "C#",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "asp-dot-net",
+   "csharp",
+   "dotnet",
+   "oop",
+   "web-api"
+  ],
+  "created": "2026-02-05",
+  "pushed": "2026-02-26"
+ },
+ {
+  "name": "gamehub",
+  "description": "Game Hub \u2014 a React-based e-commerce web app for browsing and purchasing games with a modern, responsive UI.",
+  "html_url": "https://github.com/naheel0/gamehub",
+  "homepage": "https://gamehubz0ne.vercel.app",
+  "language": "JavaScript",
+  "stars": 2,
+  "forks": 0,
+  "topics": [
+   "e-commerce-project",
+   "frontend",
+   "github",
+   "javascript",
+   "json-server",
+   "learn",
+   "react",
+   "tailwindcss",
+   "web-development"
+  ],
+  "created": "2025-11-04",
+  "pushed": "2026-02-24"
+ },
+ {
+  "name": "React-Task",
+  "description": "A collection of React projects and UI experiments, including a TODO app with useReducer state management, a theme switcher, a blog task, a login page, and a quotes app. This repo showcases practical React skills, state management techniques, and UI updates.",
+  "html_url": "https://github.com/naheel0/React-Task",
+  "homepage": "",
+  "language": "JavaScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "javascript",
+   "react",
+   "usereducer-hooks",
+   "usestate-hook"
+  ],
+  "created": "2026-01-16",
+  "pushed": "2026-02-02"
+ },
+ {
+  "name": "gamehub-db",
+  "description": "Mock REST API using JSON Server for the GameHub e-commerce app, simulating backend data for development",
+  "html_url": "https://github.com/naheel0/gamehub-db",
+  "homepage": "",
+  "language": "JavaScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "fake-rest-api",
+   "javascript",
+   "json-server"
+  ],
+  "created": "2025-11-08",
+  "pushed": "2026-02-01"
+ },
+ {
+  "name": "csharp",
+  "description": "C# practice projects including daily tasks and a student management system to learn object-oriented programming and application development.",
+  "html_url": "https://github.com/naheel0/csharp",
+  "homepage": "",
+  "language": "C#",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "csharp",
+   "oop-csharp",
+   "practice-programming"
+  ],
+  "created": "2026-01-16",
+  "pushed": "2026-01-22"
+ },
+ {
+  "name": "Redux-Task",
+  "description": "A collection of Redux practice projects, showcasing state management in React applications from beginner to advanced tasks.",
+  "html_url": "https://github.com/naheel0/Redux-Task",
+  "homepage": "",
+  "language": "JavaScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "javascript",
+   "react",
+   "react-redux",
+   "redux",
+   "state-management"
+  ],
+  "created": "2026-01-16",
+  "pushed": "2026-01-16"
+ },
+ {
+  "name": "facebook-login-clone",
+  "description": "Static clone of the Facebook login page built with HTML and CSS.",
+  "html_url": "https://github.com/naheel0/facebook-login-clone",
+  "homepage": "https://naheel0.github.io/facebook-login-clone",
+  "language": "HTML",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "clone",
+   "css",
+   "frontend",
+   "html"
+  ],
+  "created": "2025-08-10",
+  "pushed": "2026-01-09"
+ },
+ {
+  "name": "react-Calculator",
+  "description": "A simple and responsive React calculator app with basic arithmetic operations and a user-friendly interface.",
+  "html_url": "https://github.com/naheel0/react-Calculator",
+  "homepage": "https://naheel0.github.io/react-Calculator/",
+  "language": "JavaScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "calculator",
+   "javascript",
+   "react",
+   "responsive-design",
+   "tailwindcss"
+  ],
+  "created": "2025-11-25",
+  "pushed": "2025-11-29"
+ },
+ {
+  "name": "react-weather-app",
+  "description": "A React app that shows real-time weather information for any city with a clean, responsive interface.",
+  "html_url": "https://github.com/naheel0/react-weather-app",
+  "homepage": "https://naheel0.github.io/react-weather-app/",
+  "language": "JavaScript",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "api",
+   "javascript",
+   "react",
+   "tailwindcss",
+   "weather-app"
+  ],
+  "created": "2025-11-22",
+  "pushed": "2025-11-28"
+ },
+ {
+  "name": "naheel",
+  "description": "A personal portfolio website built with HTML, CSS, and JavaScript, featuring a contact form powered by EmailJS for real-time messaging.",
+  "html_url": "https://github.com/naheel0/naheel",
+  "homepage": "https://naheel0.github.io/naheel",
+  "language": "CSS",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "bootstrap",
+   "css",
+   "emailjs",
+   "html",
+   "html-css-javascript",
+   "personal-website",
+   "protfolio-website"
+  ],
+  "created": "2025-08-22",
+  "pushed": "2025-10-09"
+ },
+ {
+  "name": "w3school-nav-bar",
+  "description": "Responsive navigation bar recreated from W3Schools using plain HTML and CSS.",
+  "html_url": "https://github.com/naheel0/w3school-nav-bar",
+  "homepage": "https://naheel0.github.io/w3school-nav-bar/",
+  "language": "HTML",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "clone",
+   "css",
+   "html",
+   "navbar"
+  ],
+  "created": "2025-08-22",
+  "pushed": "2025-10-08"
+ },
+ {
+  "name": "calculator",
+  "description": "A basic calculator built with HTML, CSS, and JavaScript, supporting arithmetic operations with a clean and responsive interface.",
+  "html_url": "https://github.com/naheel0/calculator",
+  "homepage": "https://naheel0.github.io/calculator",
+  "language": "HTML",
+  "stars": 0,
+  "forks": 0,
+  "topics": [
+   "calculator",
+   "css",
+   "html",
+   "html-css-javascript",
+   "javascript"
+  ],
+  "created": "2025-09-04",
+  "pushed": "2025-10-02"
+ },
+ {
+  "name": "justdial-clone",
+  "description": "Front page clone of JustDial built with HTML and CSS.",
+  "html_url": "https://github.com/naheel0/justdial-clone",
+  "homepage": "https://naheel0.github.io/justdial-clone/",
+  "language": "HTML",
+  "stars": 1,
+  "forks": 0,
+  "topics": [
+   "clone",
+   "css",
+   "frontend",
+   "html"
+  ],
+  "created": "2025-08-08",
+  "pushed": "2025-09-21"
+ }
+]

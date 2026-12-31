@@ -1,0 +1,161 @@
+{
+  "who": {
+    "name": "Naheel Muhammed",
+    "handle": "naheel0",
+    "year": 2026,
+    "title": "The 2026 Archive",
+    "tagline": "Everything I built, wrote and broke in 2026, kept in one place.",
+    "intro": "A personal archive of the year, compiled from my own DEV analytics, the GitHub contribution graph and the dev-skills data store. Nothing here was typed in from memory. All of it was already being logged.",
+    "links": {
+      "github": "https://github.com/naheel0",
+      "devto": "https://dev.to/naheel0",
+      "site": "https://naheel.me"
+    }
+  },
+  "months_order": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+  "month_names": ["January","February","March","April","May","June","July","August","September","October","November","December"],
+  "months": {
+    "01": {
+      "title": "Foundations, on purpose",
+      "note": "The year opened in the basics: C# console apps, React state, Redux reducers. Small repos, one commit at a time, no audience yet. React-Task was still getting commits from last year's run and Redux-Task wrapped up its last eight."
+    },
+    "02": {
+      "title": "The .NET detour",
+      "note": "February is where the graph turns red. .Net-Task ran for three weeks while I worked through OOP tasks and small Web APIs. The GameHub prototype from November got its final four commits. February 12 is the single busiest day of the year: 62 contributions.",
+      "extras": [
+        { "date": "2026-02-12", "kind": "moment", "title": "Busiest day of the year", "meta": "62 contributions", "href": "" }
+      ]
+    },
+    "03": {
+      "title": "The SQL month",
+      "note": "March is the biggest month by contribution count: 577. SQL Server scripts with real foreign keys and queries, then a Students CRUD API in ADO.NET. Six commits on SQL-Task, one on ADO.NET-Task; the rest of the month was coursework and private practice."
+    },
+    "04": {
+      "title": "Heads down",
+      "note": "No launch and no new public repo, but 296 contributions. Most of it went into practice I never published. Not every month needs a release note."
+    },
+    "05": {
+      "title": "GameHub gets serious",
+      "note": "On May 1 the GameHub-fullstack repo appeared and took 37 commits in a single month: React frontend, ASP.NET Core API, cart, orders, admin. This is the project that would keep coming back all the way to December."
+    },
+    "06": {
+      "title": "Slow month, long project",
+      "note": "The quietest month of the year: 123 contributions and 16 commits. All of them on GameHub. Slow months are part of the graph too."
+    },
+    "07": {
+      "title": "FarmClaim",
+      "note": "On July 12 I started FarmClaim, a crop-insurance and claims platform: farmers file claims with photos, Gemini vision reads the damage. 66 commits before the month ended."
+    },
+    "08": {
+      "title": "Harvest",
+      "note": "Back to 414 contributions. FarmClaim took 39 commits, GameHub 18. Two projects in parallel for the first time this year."
+    },
+    "09": {
+      "title": "Side quests",
+      "note": "209 contributions. GameHub kept moving, and a one-day experiment called inventory-purchase-form landed on September 16: React and Vite on the front, a .NET Web API behind it."
+    },
+    "10": {
+      "title": "First post, first tracker",
+      "note": "On October 28 and 29 I built job-mail-tracker: 32 commits in two days, stdlib Python plus a local LLM, no cloud. On October 29 I published my first DEV post about it. Ten months of building ended with the first time I wrote about the work."
+    },
+    "11": {
+      "title": "dev-skills goes out",
+      "note": "On November 18, dev-skills shipped: nine agent skills for people who publish on DEV. The first post about it went up the same day. Three posts in November after a year of none, and 148 stars would follow by New Year's Eve."
+    },
+    "12": {
+      "title": "The loudest month",
+      "note": "Nine posts, 42 comments and two releases. dev-skills v2 added two skills and fixed three wrong numbers. Molt shipped on December 19 and the post about it became the most-read and most-discussed of the year. GameHub learned to run on SQL Server and PostgreSQL. The archive closes with 13 posts, 491 views and 63 followers."
+    }
+  },
+  "projects": [
+    {
+      "name": "dev-skills",
+      "featured": true,
+      "kicker": "Agent skills for DEV.to",
+      "started": "2026-11",
+      "display": "dev-skills",
+      "stack": ["Python", "SQLite", "Node", "Astro"],
+      "note": "Nine skills that draft, humanize, audit and plan DEV posts, with a learning loop that waits for ten audited posts before changing a tactic. Version 2 added two skills and fixed three wrong numbers."
+    },
+    {
+      "name": "FarmClaim",
+      "featured": true,
+      "kicker": "Crop-insurance claims, read by Gemini",
+      "started": "2026-07",
+      "display": "FarmClaim",
+      "stack": ["C#", "ASP.NET Core", "SQL Server", "Gemini"],
+      "note": "Farmers file claims with photos and Gemini vision reads the damage. 105 of the year's 115 commits landed in July and August, which is what a harvest month looks like in git."
+    },
+    {
+      "name": "GameHub-fullstack",
+      "featured": true,
+      "kicker": "A game store with real payments",
+      "started": "2026-05",
+      "display": "GameHub",
+      "stack": ["React", "ASP.NET Core", "EF Core", "SQL Server", "PostgreSQL", "Razorpay"],
+      "note": "Twenty titles, cart, wishlist, an admin dashboard and a Razorpay checkout with amount verification. 2026 was the year the API moved to .NET 8 and learned to run the same DbContext on two databases."
+    },
+    {
+      "name": "molt",
+      "featured": true,
+      "kicker": "Agent memory that keeps receipts",
+      "started": "2026-12",
+      "display": "Molt",
+      "stack": ["Python", "SQLite", "OpenClaw"],
+      "note": "A local memory lifecycle skill for OpenClaw: audits sessions, writes a project handoff and turns corrections into rules you approve before the agent can recall them. Six commits in six days; the post about it became the most-read and most-discussed of the year."
+    },
+    {
+      "name": "job-mail-tracker",
+      "featured": true,
+      "kicker": "A job inbox that never leaves the machine",
+      "started": "2026-10",
+      "display": "job-mail-tracker",
+      "stack": ["Python stdlib", "Local LLM"],
+      "note": "Local-first job-hunt email tracker. Any OpenAI-compatible LLM classifies your inbox, SQLite keeps the state and nothing leaves the machine. 32 commits in two days, and my first DEV post came out of it the same day."
+    }
+  ],
+  "smaller_repos": [
+    { "name": "inventory-purchase-form", "started": "2026-09" },
+    { "name": "SQL-Task", "started": "2026-03" },
+    { "name": "ADO.NET-Task", "started": "2026-03" },
+    { "name": ".Net-Task", "started": "2026-02" },
+    { "name": "gamehub", "started": "2026-02" },
+    { "name": "csharp", "started": "2026-01" },
+    { "name": "React-Task", "started": "2026-01" },
+    { "name": "Redux-Task", "started": "2026-01" }
+  ],
+  "skills": [
+    { "slug": "dev-post", "line": "Turn one raw idea into a full draft, three title options and a copy-ready block." },
+    { "slug": "dev-human", "line": "Strip AI tells from a draft and score it against a human-sounding check." },
+    { "slug": "dev-comment", "line": "Write a useful comment on someone else's post: three angles, one full comment." },
+    { "slug": "dev-reply", "line": "Triage comments under your own post and draft the replies worth sending." },
+    { "slug": "dev-plan", "line": "Build the week: what to post, which formula, and when to come back." },
+    { "slug": "dev-audit", "line": "Post-mortem on published posts, ranked by engagement rate, not views." },
+    { "slug": "dev-learn", "line": "Promote what earned attention, demote what didn't, only after ten audited posts." },
+    { "slug": "dev-profile", "line": "Score a DEV profile out of 100 and rewrite the parts that lose points." },
+    { "slug": "dev-repurpose", "line": "Turn a long asset into a DEV article with a canonical URL back to the source." }
+  ],
+  "next": {
+    "title": "What 2026 taught me, and what 2027 owes it",
+    "lessons": [
+      { "head": "Small repos count.", "body": "The C# and SQL practice repos have no stars and never will. They are also the reason the 2026 graph has 363 active days." },
+      { "head": "Write when the workflow hurts.", "body": "dev-skills and Molt both started as fixes for my own workflow. The posts that did best were the ones where I could point at the problem." },
+      { "head": "The loop is not finished.", "body": "The learning loop waited all year for ten audited posts. The formula weights are still all 1.0, which is the honest state of the experiment." }
+    ],
+    "goals": [
+      "Run dev-skills through a full ten-post audit and let the data change something, not just the notes.",
+      "Get FarmClaim and Molt in front of a real first user.",
+      "Write about what broke, not only what shipped.",
+      "Take one week off the commit graph."
+    ]
+  },
+  "colophon": {
+    "sources": [
+      "GitHub contribution graph and repository API for naheel0, 1 Jan to 31 Dec 2026",
+      "dev-skills data store: devto.db and log.md (13 posts, 42 comments, 63 followers)",
+      "Git history of the 13 public repositories created or active in 2026 that are featured here"
+    ],
+    "built_with": "Python stdlib at build time, plain HTML, CSS and a little vanilla JS. No tracking, no cookies, no analytics.",
+    "credit": "The DEV numbers come from dev-skills, my own agent-skills project. The audit that produced them lives in the dev-skills repo, MIT licensed."
+  }
+}

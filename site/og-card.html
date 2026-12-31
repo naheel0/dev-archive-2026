@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Instrument Serif";font-style:normal;src:url("fonts/instrument-serif-latin.woff2") format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url("fonts/instrument-serif-italic-latin.woff2") format("woff2")}
+@font-face{font-family:"Google Sans Flex";font-weight:100 1000;src:url("fonts/google-sans-flex-latin.woff2") format("woff2")}
+@font-face{font-family:"Google Sans Code";font-weight:300 800;src:url("fonts/google-sans-code-latin.woff2") format("woff2")}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#f2eee4;color:#17150f;font-family:"Google Sans Flex",sans-serif;position:relative;overflow:hidden;padding:40px 56px}
+.grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0 0.06 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{display:flex;justify-content:space-between;border-bottom:1px solid #17150f;padding-bottom:14px;font-family:"Google Sans Code",monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#4e483c}
+.top b{color:#17150f}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:196px;line-height:.8;letter-spacing:-.03em;margin-top:34px}
+h1 em{color:#d23c1c;margin-left:120px}
+.stamp{position:absolute;top:96px;right:70px;border:3px solid #d23c1c;outline:2px solid #d23c1c;outline-offset:4px;color:#d23c1c;font-family:"Google Sans Code",monospace;font-weight:700;font-size:16px;letter-spacing:.22em;text-align:center;padding:14px 20px;transform:rotate(7deg);line-height:1.25}
+.stamp b{display:block;font-size:34px;letter-spacing:.06em}
+.foot{position:absolute;left:56px;right:56px;bottom:36px;display:flex;justify-content:space-between;align-items:end;border-top:1px solid #17150f;padding-top:16px}
+.stats{display:flex;gap:34px}
+.stats div{display:flex;flex-direction:column}
+.stats strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:44px;line-height:1}
+.stats span{font-family:"Google Sans Code",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4e483c;margin-top:4px}
+.who{font-family:"Google Sans Code",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#4e483c;text-align:right;line-height:1.7}
+.who b{color:#17150f}
+</style></head><body><div class="grain"></div>
+<div class="top"><span><b>NAHEEL MUHAMMED</b> &nbsp; @NAHEEL0</span><span>DEV.TO · GITHUB · 2026</span></div>
+<h1>The 2026<br><em>Archive</em></h1>
+<div class="stamp">KEPT<b>2026</b></div>
+<div class="foot"><div class="stats">
+<div><strong>3,663</strong><span>contributions</span></div>
+<div><strong>2,400</strong><span>commits</span></div>
+<div><strong>13</strong><span>DEV posts</span></div>
+<div><strong>148</strong><span>stars on dev-skills</span></div>
+</div><div class="who"><b>A year in the open</b><br>built · written · broken<br>and kept in one place</div></div>
+</body></html>

@@ -1,0 +1,2863 @@
+{
+ "meta": {
+  "generated_at": "2026-12-31T18:15:28+00:00",
+  "snapshot": "31 December 2026",
+  "year": 2026
+ },
+ "stats": {
+  "contributions": 3663,
+  "commits": 2400,
+  "pull_requests": 261,
+  "issues": 188,
+  "repositories": 55,
+  "active_days": 363,
+  "best_day": {
+   "date": "2026-02-12",
+   "count": 62
+  },
+  "followers": 63,
+  "stars_total": 159,
+  "stars_2026": 149,
+  "posts": 13,
+  "views": 491,
+  "reactions": 20,
+  "post_comments": 61,
+  "comments_written": 42,
+  "comment_words": 5273,
+  "comment_avg_words": 125.5,
+  "comment_avg_score": 85.5,
+  "comment_threads": 21,
+  "skills": 9
+ },
+ "heatmap": [
+  {
+   "date": "2026-01-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-02",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-03",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-05",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-06",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-07",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-08",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-09",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-10",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-11",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-12",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-13",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-15",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-16",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-01-17",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-01-18",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-19",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-20",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-21",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-22",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-23",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-24",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-01-25",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-01-26",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-01-27",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-01-28",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-01-29",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-01-30",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-01-31",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-02-01",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-02-02",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-02-03",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-02-04",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-02-05",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-02-06",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-02-07",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-02-08",
+   "contributionCount": 46
+  },
+  {
+   "date": "2026-02-09",
+   "contributionCount": 42
+  },
+  {
+   "date": "2026-02-10",
+   "contributionCount": 24
+  },
+  {
+   "date": "2026-02-11",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-02-12",
+   "contributionCount": 62
+  },
+  {
+   "date": "2026-02-13",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-02-14",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-02-15",
+   "contributionCount": 23
+  },
+  {
+   "date": "2026-02-16",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-02-17",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-02-18",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-02-19",
+   "contributionCount": 25
+  },
+  {
+   "date": "2026-02-20",
+   "contributionCount": 26
+  },
+  {
+   "date": "2026-02-21",
+   "contributionCount": 25
+  },
+  {
+   "date": "2026-02-22",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-02-23",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-02-24",
+   "contributionCount": 25
+  },
+  {
+   "date": "2026-02-25",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-02-26",
+   "contributionCount": 38
+  },
+  {
+   "date": "2026-02-27",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-02-28",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-03-01",
+   "contributionCount": 35
+  },
+  {
+   "date": "2026-03-02",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-03-03",
+   "contributionCount": 31
+  },
+  {
+   "date": "2026-03-04",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-03-05",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-03-06",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-03-07",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-03-08",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-03-09",
+   "contributionCount": 46
+  },
+  {
+   "date": "2026-03-10",
+   "contributionCount": 26
+  },
+  {
+   "date": "2026-03-11",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-03-12",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-03-13",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-03-14",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-03-15",
+   "contributionCount": 26
+  },
+  {
+   "date": "2026-03-16",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-03-17",
+   "contributionCount": 25
+  },
+  {
+   "date": "2026-03-18",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-03-19",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-03-20",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-03-21",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-03-22",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-03-23",
+   "contributionCount": 30
+  },
+  {
+   "date": "2026-03-24",
+   "contributionCount": 37
+  },
+  {
+   "date": "2026-03-25",
+   "contributionCount": 29
+  },
+  {
+   "date": "2026-03-26",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-03-27",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-03-28",
+   "contributionCount": 23
+  },
+  {
+   "date": "2026-03-29",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-03-30",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-03-31",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-04-01",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-04-02",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-03",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-04-04",
+   "contributionCount": 17
+  },
+  {
+   "date": "2026-04-05",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-04-06",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-04-07",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-04-08",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-09",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-04-10",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-04-11",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-04-12",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-04-13",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-04-14",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-04-15",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-04-16",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-04-17",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-04-18",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-04-19",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-04-20",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-04-21",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-22",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-04-23",
+   "contributionCount": 28
+  },
+  {
+   "date": "2026-04-24",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-04-25",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-26",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-04-27",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-04-28",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-04-29",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-04-30",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-05-01",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-02",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-03",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-05-04",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-05-05",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-05-06",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-07",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-05-08",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-09",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-10",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-05-11",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-12",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-05-13",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-05-14",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-15",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-05-16",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-17",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-18",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-19",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-20",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-05-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-05-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-23",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-05-24",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-05-25",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-26",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-05-27",
+   "contributionCount": 25
+  },
+  {
+   "date": "2026-05-28",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-05-29",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-05-30",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-05-31",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-01",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-02",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-03",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-06-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-05",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-06",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-06-07",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-06-08",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-06-09",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-06-10",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-11",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-12",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-13",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-15",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-06-16",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-17",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-18",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-19",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-20",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-24",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-25",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-26",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-27",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-06-28",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-06-29",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-30",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-07-01",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-07-02",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-07-03",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-04",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-05",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-06",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-07",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-08",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-09",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-07-10",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-11",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-12",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-13",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-14",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-07-15",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-16",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-07-17",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-18",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-19",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-20",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-21",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-22",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-07-23",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-24",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-07-25",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-26",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-07-27",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-28",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-29",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-07-30",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-07-31",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-08-01",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-08-02",
+   "contributionCount": 57
+  },
+  {
+   "date": "2026-08-03",
+   "contributionCount": 34
+  },
+  {
+   "date": "2026-08-04",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-08-05",
+   "contributionCount": 29
+  },
+  {
+   "date": "2026-08-06",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-08-07",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-08-08",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-08-09",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-08-10",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-08-11",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-08-12",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-08-13",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-08-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-08-15",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-08-16",
+   "contributionCount": 17
+  },
+  {
+   "date": "2026-08-17",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-08-18",
+   "contributionCount": 31
+  },
+  {
+   "date": "2026-08-19",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-08-20",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-08-21",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-08-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-24",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-08-25",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-08-26",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-08-27",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-08-28",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-29",
+   "contributionCount": 19
+  },
+  {
+   "date": "2026-08-30",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-08-31",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-09-01",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-02",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-09-03",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-04",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-09-05",
+   "contributionCount": 24
+  },
+  {
+   "date": "2026-09-06",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-07",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-08",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-09-09",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-10",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-11",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-09-12",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-13",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-09-14",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-09-15",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-09-16",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-17",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-09-18",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-19",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-20",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-09-21",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-09-22",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-24",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-09-25",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-26",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-09-27",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-09-28",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-29",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-09-30",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-10-01",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-10-02",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-03",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-10-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-05",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-06",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-07",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-10-08",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-10-09",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-10",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-10-11",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-10-12",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-10-13",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-10-14",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-10-15",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-16",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-10-17",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-18",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-19",
+   "contributionCount": 24
+  },
+  {
+   "date": "2026-10-20",
+   "contributionCount": 23
+  },
+  {
+   "date": "2026-10-21",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-10-22",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-10-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-10-24",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-10-25",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-10-26",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-10-27",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-10-28",
+   "contributionCount": 30
+  },
+  {
+   "date": "2026-10-29",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-10-30",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-31",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-11-01",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-11-02",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-11-03",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-11-04",
+   "contributionCount": 31
+  },
+  {
+   "date": "2026-11-05",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-11-06",
+   "contributionCount": 34
+  },
+  {
+   "date": "2026-11-07",
+   "contributionCount": 44
+  },
+  {
+   "date": "2026-11-08",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-11-09",
+   "contributionCount": 34
+  },
+  {
+   "date": "2026-11-10",
+   "contributionCount": 46
+  },
+  {
+   "date": "2026-11-11",
+   "contributionCount": 29
+  },
+  {
+   "date": "2026-11-12",
+   "contributionCount": 39
+  },
+  {
+   "date": "2026-11-13",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-11-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-11-15",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-11-16",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-11-17",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-11-18",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-11-19",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-11-20",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-11-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-11-22",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-11-23",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-11-24",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-11-25",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-11-26",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-11-27",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-11-28",
+   "contributionCount": 22
+  },
+  {
+   "date": "2026-11-29",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-11-30",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-12-01",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-12-02",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-12-03",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-12-04",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-12-05",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-12-06",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-12-07",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-12-08",
+   "contributionCount": 28
+  },
+  {
+   "date": "2026-12-09",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-12-10",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-12-11",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-12-12",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-12-13",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-12-14",
+   "contributionCount": 29
+  },
+  {
+   "date": "2026-12-15",
+   "contributionCount": 23
+  },
+  {
+   "date": "2026-12-16",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-12-17",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-12-18",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-19",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-12-20",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-12-21",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-12-22",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-12-23",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-24",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-25",
+   "contributionCount": 18
+  },
+  {
+   "date": "2026-12-26",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-12-27",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-12-28",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-29",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-30",
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-12-31",
+   "contributionCount": 14
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "contributions": 144,
+   "posts": 0
+  },
+  {
+   "month": "2026-02",
+   "contributions": 548,
+   "posts": 0
+  },
+  {
+   "month": "2026-03",
+   "contributions": 577,
+   "posts": 0
+  },
+  {
+   "month": "2026-04",
+   "contributions": 296,
+   "posts": 0
+  },
+  {
+   "month": "2026-05",
+   "contributions": 222,
+   "posts": 0
+  },
+  {
+   "month": "2026-06",
+   "contributions": 123,
+   "posts": 0
+  },
+  {
+   "month": "2026-07",
+   "contributions": 119,
+   "posts": 0
+  },
+  {
+   "month": "2026-08",
+   "contributions": 414,
+   "posts": 0
+  },
+  {
+   "month": "2026-09",
+   "contributions": 209,
+   "posts": 0
+  },
+  {
+   "month": "2026-10",
+   "contributions": 235,
+   "posts": 1
+  },
+  {
+   "month": "2026-11",
+   "contributions": 421,
+   "posts": 3
+  },
+  {
+   "month": "2026-12",
+   "contributions": 355,
+   "posts": 9
+  }
+ ],
+ "months": [
+  {
+   "key": "2026-01",
+   "num": "01",
+   "name": "January",
+   "short": "Jan",
+   "title": "Foundations, on purpose",
+   "note": "The year opened in the basics: C# console apps, React state, Redux reducers. Small repos, one commit at a time, no audience yet. React-Task was still getting commits from last year's run and Redux-Task wrapped up its last eight.",
+   "contributions": 144,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-01-16",
+     "kind": "repo",
+     "title": "React-Task",
+     "meta": "New repository · JavaScript",
+     "href": "https://github.com/naheel0/React-Task"
+    },
+    {
+     "date": "2026-01-16",
+     "kind": "repo",
+     "title": "csharp",
+     "meta": "New repository · C#",
+     "href": "https://github.com/naheel0/csharp"
+    },
+    {
+     "date": "2026-01-16",
+     "kind": "repo",
+     "title": "Redux-Task",
+     "meta": "New repository · JavaScript",
+     "href": "https://github.com/naheel0/Redux-Task"
+    }
+   ]
+  },
+  {
+   "key": "2026-02",
+   "num": "02",
+   "name": "February",
+   "short": "Feb",
+   "title": "The .NET detour",
+   "note": "February is where the graph turns red. .Net-Task ran for three weeks while I worked through OOP tasks and small Web APIs. The GameHub prototype from November got its final four commits. February 12 is the single busiest day of the year: 62 contributions.",
+   "contributions": 548,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-02-05",
+     "kind": "repo",
+     "title": ".Net-Task",
+     "meta": "New repository · C#",
+     "href": "https://github.com/naheel0/.Net-Task"
+    },
+    {
+     "date": "2026-02-12",
+     "kind": "moment",
+     "title": "Busiest day of the year",
+     "meta": "62 contributions",
+     "href": ""
+    }
+   ]
+  },
+  {
+   "key": "2026-03",
+   "num": "03",
+   "name": "March",
+   "short": "Mar",
+   "title": "The SQL month",
+   "note": "March is the biggest month by contribution count: 577. SQL Server scripts with real foreign keys and queries, then a Students CRUD API in ADO.NET. Six commits on SQL-Task, one on ADO.NET-Task; the rest of the month was coursework and private practice.",
+   "contributions": 577,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-03-12",
+     "kind": "repo",
+     "title": "SQL-Task",
+     "meta": "New repository · TSQL",
+     "href": "https://github.com/naheel0/SQL-Task"
+    },
+    {
+     "date": "2026-03-19",
+     "kind": "repo",
+     "title": "ADO.NET-Task",
+     "meta": "New repository · C#",
+     "href": "https://github.com/naheel0/ADO.NET-Task"
+    }
+   ]
+  },
+  {
+   "key": "2026-04",
+   "num": "04",
+   "name": "April",
+   "short": "Apr",
+   "title": "Heads down",
+   "note": "No launch and no new public repo, but 296 contributions. Most of it went into practice I never published. Not every month needs a release note.",
+   "contributions": 296,
+   "posts": 0,
+   "highlights": []
+  },
+  {
+   "key": "2026-05",
+   "num": "05",
+   "name": "May",
+   "short": "May",
+   "title": "GameHub gets serious",
+   "note": "On May 1 the GameHub-fullstack repo appeared and took 37 commits in a single month: React frontend, ASP.NET Core API, cart, orders, admin. This is the project that would keep coming back all the way to December.",
+   "contributions": 222,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-05-01",
+     "kind": "repo",
+     "title": "GameHub",
+     "meta": "New repository · TypeScript",
+     "href": "https://github.com/naheel0/GameHub-fullstack"
+    }
+   ]
+  },
+  {
+   "key": "2026-06",
+   "num": "06",
+   "name": "June",
+   "short": "Jun",
+   "title": "Slow month, long project",
+   "note": "The quietest month of the year: 123 contributions and 16 commits. All of them on GameHub. Slow months are part of the graph too.",
+   "contributions": 123,
+   "posts": 0,
+   "highlights": []
+  },
+  {
+   "key": "2026-07",
+   "num": "07",
+   "name": "July",
+   "short": "Jul",
+   "title": "FarmClaim",
+   "note": "On July 12 I started FarmClaim, a crop-insurance and claims platform: farmers file claims with photos, Gemini vision reads the damage. 66 commits before the month ended.",
+   "contributions": 119,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-07-11",
+     "kind": "repo",
+     "title": "FarmClaim",
+     "meta": "New repository · C#",
+     "href": "https://github.com/naheel0/FarmClaim"
+    }
+   ]
+  },
+  {
+   "key": "2026-08",
+   "num": "08",
+   "name": "August",
+   "short": "Aug",
+   "title": "Harvest",
+   "note": "Back to 414 contributions. FarmClaim took 39 commits, GameHub 18. Two projects in parallel for the first time this year.",
+   "contributions": 414,
+   "posts": 0,
+   "highlights": []
+  },
+  {
+   "key": "2026-09",
+   "num": "09",
+   "name": "September",
+   "short": "Sep",
+   "title": "Side quests",
+   "note": "209 contributions. GameHub kept moving, and a one-day experiment called inventory-purchase-form landed on September 16: React and Vite on the front, a .NET Web API behind it.",
+   "contributions": 209,
+   "posts": 0,
+   "highlights": [
+    {
+     "date": "2026-09-16",
+     "kind": "repo",
+     "title": "inventory-purchase-form",
+     "meta": "New repository · C#",
+     "href": "https://github.com/naheel0/inventory-purchase-form"
+    }
+   ]
+  },
+  {
+   "key": "2026-10",
+   "num": "10",
+   "name": "October",
+   "short": "Oct",
+   "title": "First post, first tracker",
+   "note": "On October 28 and 29 I built job-mail-tracker: 32 commits in two days, stdlib Python plus a local LLM, no cloud. On October 29 I published my first DEV post about it. Ten months of building ended with the first time I wrote about the work.",
+   "contributions": 235,
+   "posts": 1,
+   "highlights": [
+    {
+     "date": "2026-10-29",
+     "kind": "repo",
+     "title": "job-mail-tracker",
+     "meta": "New repository · Python",
+     "href": "https://github.com/naheel0/job-mail-tracker"
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "post",
+     "title": "I Built an Offline Job Hunt Tracker That Runs a Local LLM on My Inbox",
+     "meta": "27 views · 0 comments",
+     "href": "https://dev.to/naheel0/i-built-an-offline-job-hunt-tracker-that-runs-a-local-llm-on-my-inbox-5182"
+    }
+   ]
+  },
+  {
+   "key": "2026-11",
+   "num": "11",
+   "name": "November",
+   "short": "Nov",
+   "title": "dev-skills goes out",
+   "note": "On November 18, dev-skills shipped: nine agent skills for people who publish on DEV. The first post about it went up the same day. Three posts in November after a year of none, and 148 stars would follow by New Year's Eve.",
+   "contributions": 421,
+   "posts": 3,
+   "highlights": [
+    {
+     "date": "2026-11-18",
+     "kind": "repo",
+     "title": "dev-skills",
+     "meta": "New repository · Python",
+     "href": "https://github.com/naheel0/dev-skills"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "post",
+     "title": "Why My AI Writer Waits 10 Posts Before Learning",
+     "meta": "4 views · 0 comments",
+     "href": "https://dev.to/naheel0/why-my-ai-writer-waits-10-posts-before-learning-1fi1"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "post",
+     "title": "How to Verify Razorpay Payments in ASP.NET Core",
+     "meta": "14 views · 0 comments",
+     "href": "https://dev.to/naheel0/how-to-verify-razorpay-payments-in-aspnet-core-4con"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "post",
+     "title": "I Built a Tool That Learns From My Audience. I Had 4 Readers.",
+     "meta": "50 views · 0 comments",
+     "href": "https://dev.to/naheel0/i-built-a-tool-that-learns-from-my-audience-i-had-4-readers-5953"
+    }
+   ]
+  },
+  {
+   "key": "2026-12",
+   "num": "12",
+   "name": "December",
+   "short": "Dec",
+   "title": "The loudest month",
+   "note": "Nine posts, 42 comments and two releases. dev-skills v2 added two skills and fixed three wrong numbers. Molt shipped on December 19 and the post about it became the most-read and most-discussed of the year. GameHub learned to run on SQL Server and PostgreSQL. The archive closes with 13 posts, 491 views and 63 followers.",
+   "contributions": 355,
+   "posts": 9,
+   "highlights": [
+    {
+     "date": "2026-12-03",
+     "kind": "post",
+     "title": "dev-skills v2: Two New Skills, Three Wrong Numbers",
+     "meta": "42 views · 0 comments",
+     "href": "https://dev.to/naheel0/dev-skills-v2-two-new-skills-three-wrong-numbers-3gkl"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "post",
+     "title": "I redesigned a Next.js site in two days without a motion library",
+     "meta": "14 views · 0 comments",
+     "href": "https://dev.to/naheel0/i-redesigned-a-nextjs-site-in-two-days-without-a-motion-library-56ga"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "post",
+     "title": "Verifying the payment signature isn't enough. I also check the amount.",
+     "meta": "36 views · 2 comments",
+     "href": "https://dev.to/naheel0/verifying-the-payment-signature-isnt-enough-i-also-check-the-amount-4m4d"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "post",
+     "title": "106 stars in 24 days: nine skills for dev.to",
+     "meta": "23 views · 8 comments",
+     "href": "https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "post",
+     "title": "One Square Root Cost Me 4 Round-Trips and 2,488 Tokens: Tracing It With Sentry",
+     "meta": "10 views · 0 comments",
+     "href": "https://dev.to/naheel0/one-square-root-cost-me-4-round-trips-and-2488-tokens-tracing-it-with-sentry-o7e"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "post",
+     "title": "My Job Tracker Kept Telling Me to Reply to Myself",
+     "meta": "23 views · 0 comments",
+     "href": "https://dev.to/naheel0/my-job-tracker-kept-telling-me-to-reply-to-myself-442e"
+    },
+    {
+     "date": "2026-12-19",
+     "kind": "repo",
+     "title": "Molt",
+     "meta": "New repository · Python",
+     "href": "https://github.com/naheel0/molt"
+    },
+    {
+     "date": "2026-12-19",
+     "kind": "post",
+     "title": "One DbContext, two databases: running the same .NET 8 API on SQL Server and PostgreSQL",
+     "meta": "70 views · 0 comments",
+     "href": "https://dev.to/naheel0/one-dbcontext-two-databases-running-the-same-net-8-api-on-sql-server-and-postgresql-cla"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "post",
+     "title": "I Built Molt After OpenClaw Forgot My PostgreSQL Decision",
+     "meta": "119 views · 30 comments",
+     "href": "https://dev.to/naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc"
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "post",
+     "title": "Why My Agent Memory Tool Won't Replace an Approved Rule",
+     "meta": "59 views · 21 comments",
+     "href": "https://dev.to/naheel0/why-my-agent-memory-tool-wont-replace-an-approved-rule-g2a"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "name": "dev-skills",
+   "featured": true,
+   "kicker": "Agent skills for DEV.to",
+   "started": "2026-11",
+   "display": "dev-skills",
+   "stack": [
+    "Python",
+    "SQLite",
+    "Node",
+    "Astro"
+   ],
+   "note": "Nine skills that draft, humanize, audit and plan DEV posts, with a learning loop that waits for ten audited posts before changing a tactic. Version 2 added two skills and fixed three wrong numbers.",
+   "index": 1,
+   "url": "https://github.com/naheel0/dev-skills",
+   "description": "Agent skills for developers who publish on DEV.to: draft in your voice, strip machine tells, and change a tactic only after ten audited posts.",
+   "language": "Python",
+   "stars": 148,
+   "created": "2026-11-18",
+   "commits": 45,
+   "first": "2026-11-18",
+   "last": "2026-12-31",
+   "months": {
+    "2026-11": 5,
+    "2026-12": 40
+   }
+  },
+  {
+   "name": "FarmClaim",
+   "featured": true,
+   "kicker": "Crop-insurance claims, read by Gemini",
+   "started": "2026-07",
+   "display": "FarmClaim",
+   "stack": [
+    "C#",
+    "ASP.NET Core",
+    "SQL Server",
+    "Gemini"
+   ],
+   "note": "Farmers file claims with photos and Gemini vision reads the damage. 105 of the year's 115 commits landed in July and August, which is what a harvest month looks like in git.",
+   "index": 2,
+   "url": "https://github.com/naheel0/FarmClaim",
+   "description": "AI-powered crop insurance & claim platform. Farmers file claims with photos; Gemini vision + historical weather data verify damage automatically. ASP.NET Core + Next.js.",
+   "language": "C#",
+   "stars": 0,
+   "created": "2026-07-11",
+   "commits": 115,
+   "first": "2026-07-12",
+   "last": "2026-12-27",
+   "months": {
+    "2026-07": 66,
+    "2026-08": 39,
+    "2026-10": 1,
+    "2026-11": 3,
+    "2026-12": 6
+   }
+  },
+  {
+   "name": "GameHub-fullstack",
+   "featured": true,
+   "kicker": "A game store with real payments",
+   "started": "2026-05",
+   "display": "GameHub",
+   "stack": [
+    "React",
+    "ASP.NET Core",
+    "EF Core",
+    "SQL Server",
+    "PostgreSQL",
+    "Razorpay"
+   ],
+   "note": "Twenty titles, cart, wishlist, an admin dashboard and a Razorpay checkout with amount verification. 2026 was the year the API moved to .NET 8 and learned to run the same DbContext on two databases.",
+   "index": 3,
+   "url": "https://github.com/naheel0/GameHub-fullstack",
+   "description": "Full-stack GameHub application built with React frontend and ASP.NET Core Web API backend using Entity Framework Core with SQL Server database.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created": "2026-05-01",
+   "commits": 106,
+   "first": "2026-05-01",
+   "last": "2026-12-16",
+   "months": {
+    "2026-05": 37,
+    "2026-06": 16,
+    "2026-07": 6,
+    "2026-08": 18,
+    "2026-09": 11,
+    "2026-10": 2,
+    "2026-11": 2,
+    "2026-12": 14
+   }
+  },
+  {
+   "name": "molt",
+   "featured": true,
+   "kicker": "Agent memory that keeps receipts",
+   "started": "2026-12",
+   "display": "Molt",
+   "stack": [
+    "Python",
+    "SQLite",
+    "OpenClaw"
+   ],
+   "note": "A local memory lifecycle skill for OpenClaw: audits sessions, writes a project handoff and turns corrections into rules you approve before the agent can recall them. Six commits in six days; the post about it became the most-read and most-discussed of the year.",
+   "index": 4,
+   "url": "https://github.com/naheel0/molt",
+   "description": "Your agent forgets. Molt remembers why. An evidence-backed memory lifecycle skill for OpenClaw: audit sessions, archive transcripts, HANDOFF.md handoffs, and a user-approved scar ledger learned from corrections.",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-19",
+   "commits": 6,
+   "first": "2026-12-19",
+   "last": "2026-12-25",
+   "months": {
+    "2026-12": 6
+   }
+  },
+  {
+   "name": "job-mail-tracker",
+   "featured": true,
+   "kicker": "A job inbox that never leaves the machine",
+   "started": "2026-10",
+   "display": "job-mail-tracker",
+   "stack": [
+    "Python stdlib",
+    "Local LLM"
+   ],
+   "note": "Local-first job-hunt email tracker. Any OpenAI-compatible LLM classifies your inbox, SQLite keeps the state and nothing leaves the machine. 32 commits in two days, and my first DEV post came out of it the same day.",
+   "index": 5,
+   "url": "https://github.com/naheel0/job-mail-tracker",
+   "description": "Local-first job-hunt email tracker: stdlib Python + any OpenAI-compatible LLM classifies your Gmail into an application tracker (CSV) with a double-click static dashboard",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-10-29",
+   "commits": 32,
+   "first": "2026-10-28",
+   "last": "2026-10-29",
+   "months": {
+    "2026-10": 32
+   }
+  }
+ ],
+ "smaller_repos": [
+  {
+   "name": "inventory-purchase-form",
+   "started": "2026-09",
+   "url": "https://github.com/naheel0/inventory-purchase-form",
+   "description": "Purchase and inventory management app - React + Vite frontend, .NET Web API backend with clean architecture. Tracks products, suppliers, taxes, purchases and stock.",
+   "language": "C#",
+   "stars": 0,
+   "commits": 1,
+   "first": "2026-09-16",
+   "last": "2026-09-16"
+  },
+  {
+   "name": "SQL-Task",
+   "started": "2026-03",
+   "url": "https://github.com/naheel0/SQL-Task",
+   "description": "SQL Server practice scripts: database and table creation, foreign keys, inserts and query exercises.",
+   "language": "TSQL",
+   "stars": 1,
+   "commits": 6,
+   "first": "2026-03-12",
+   "last": "2026-03-16"
+  },
+  {
+   "name": "ADO.NET-Task",
+   "started": "2026-03",
+   "url": "https://github.com/naheel0/ADO.NET-Task",
+   "description": "Small ASP.NET Core Web API with a Students CRUD controller - practice for routing, models and controllers.",
+   "language": "C#",
+   "stars": 0,
+   "commits": 1,
+   "first": "2026-03-27",
+   "last": "2026-03-27"
+  },
+  {
+   "name": ".Net-Task",
+   "started": "2026-02",
+   "url": "https://github.com/naheel0/.Net-Task",
+   "description": "Collection of C# practice tasks: OOP console apps and several small Web APIs with controllers, services and auth.",
+   "language": "C#",
+   "stars": 0,
+   "commits": 8,
+   "first": "2026-02-05",
+   "last": "2026-02-26"
+  },
+  {
+   "name": "gamehub",
+   "started": "2026-02",
+   "url": "https://github.com/naheel0/gamehub",
+   "description": "Game Hub — a React-based e-commerce web app for browsing and purchasing games with a modern, responsive UI.",
+   "language": "JavaScript",
+   "stars": 2,
+   "commits": 4,
+   "first": "2026-02-01",
+   "last": "2026-02-24"
+  },
+  {
+   "name": "csharp",
+   "started": "2026-01",
+   "url": "https://github.com/naheel0/csharp",
+   "description": "C# practice projects including daily tasks and a student management system to learn object-oriented programming and application development.",
+   "language": "C#",
+   "stars": 0,
+   "commits": 8,
+   "first": "2026-01-16",
+   "last": "2026-01-22"
+  },
+  {
+   "name": "React-Task",
+   "started": "2026-01",
+   "url": "https://github.com/naheel0/React-Task",
+   "description": "A collection of React projects and UI experiments, including a TODO app with useReducer state management, a theme switcher, a blog task, a login page, and a quotes app. This repo showcases practical React skills, state management techniques, and UI updates.",
+   "language": "JavaScript",
+   "stars": 0,
+   "commits": 32,
+   "first": "2026-01-01",
+   "last": "2026-02-02"
+  },
+  {
+   "name": "Redux-Task",
+   "started": "2026-01",
+   "url": "https://github.com/naheel0/Redux-Task",
+   "description": "A collection of Redux practice projects, showcasing state management in React applications from beginner to advanced tasks.",
+   "language": "JavaScript",
+   "stars": 0,
+   "commits": 8,
+   "first": "2026-01-01",
+   "last": "2026-01-16"
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-10-29",
+   "title": "I Built an Offline Job Hunt Tracker That Runs a Local LLM on My Inbox",
+   "url": "https://dev.to/naheel0/i-built-an-offline-job-hunt-tracker-that-runs-a-local-llm-on-my-inbox-5182",
+   "views": 27,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "hf26challenge",
+    "devchallenge",
+    "ai",
+    "python"
+   ],
+   "formula": "",
+   "series": "",
+   "human": null,
+   "first_line": "Your job search shouldn't be someone else's training data."
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Why My AI Writer Waits 10 Posts Before Learning",
+   "url": "https://dev.to/naheel0/why-my-ai-writer-waits-10-posts-before-learning-1fi1",
+   "views": 4,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "ai",
+    "webdev",
+    "showdev",
+    "productivity"
+   ],
+   "formula": "#5",
+   "series": "Building dev-skills (47734)",
+   "human": 88,
+   "first_line": "Generic writing advice is a prior."
+  },
+  {
+   "date": "2026-11-27",
+   "title": "How to Verify Razorpay Payments in ASP.NET Core",
+   "url": "https://dev.to/naheel0/how-to-verify-razorpay-payments-in-aspnet-core-4con",
+   "views": 14,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "aspdotnet",
+    "csharp",
+    "webdev",
+    "security"
+   ],
+   "formula": "",
+   "series": "",
+   "human": null,
+   "first_line": "A browser can tell my API that a payment succeeded. It can also tell my API that it paid ₹1 for a ₹4,399 order. Both requests arrive in the same shape, so I stopped trying to tell them apart at the edge."
+  },
+  {
+   "date": "2026-11-28",
+   "title": "I Built a Tool That Learns From My Audience. I Had 4 Readers.",
+   "url": "https://dev.to/naheel0/i-built-a-tool-that-learns-from-my-audience-i-had-4-readers-5953",
+   "views": 50,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "codenewbiestory",
+    "codenewbie",
+    "ai",
+    "beginners"
+   ],
+   "formula": "",
+   "series": "",
+   "human": null,
+   "first_line": "I spent two weeks building a set of agent skills that write dev.to posts in my voice, read the analytics afterwards, and change how the next post gets written."
+  },
+  {
+   "date": "2026-12-03",
+   "title": "dev-skills v2: Two New Skills, Three Wrong Numbers",
+   "url": "https://dev.to/naheel0/dev-skills-v2-two-new-skills-three-wrong-numbers-3gkl",
+   "views": 42,
+   "reactions": 2,
+   "comments": 0,
+   "tags": [
+    "python",
+    "opensource",
+    "programming",
+    "productivity"
+   ],
+   "formula": "#8",
+   "series": "Building dev-skills (47734)",
+   "human": 90,
+   "first_line": "I maintain a set of agent skills that write my dev.to posts."
+  },
+  {
+   "date": "2026-12-08",
+   "title": "I redesigned a Next.js site in two days without a motion library",
+   "url": "https://dev.to/naheel0/i-redesigned-a-nextjs-site-in-two-days-without-a-motion-library-56ga",
+   "views": 14,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "nextjs",
+    "webdev",
+    "a11y",
+    "design"
+   ],
+   "formula": "#10",
+   "series": "",
+   "human": 86,
+   "first_line": "ReadmeGenAI v2.0.0 went live on December 8."
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Verifying the payment signature isn't enough. I also check the amount.",
+   "url": "https://dev.to/naheel0/verifying-the-payment-signature-isnt-enough-i-also-check-the-amount-4m4d",
+   "views": 36,
+   "reactions": 1,
+   "comments": 2,
+   "tags": [
+    "dotnet",
+    "csharp",
+    "react",
+    "showdev"
+   ],
+   "formula": "#5",
+   "series": "",
+   "human": null,
+   "first_line": "GameHub is live at [gamehub.naheel.me](https://gamehub.naheel.me), source at [naheel0/GameHub-fullstack](https://github.com/naheel0/GameHub-fullstack). Twenty titles, cart, wishlist, admin dashboard, and a checkout that takes real payments through Razorpay."
+  },
+  {
+   "date": "2026-12-12",
+   "title": "106 stars in 24 days: nine skills for dev.to",
+   "url": "https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
+   "views": 23,
+   "reactions": 3,
+   "comments": 8,
+   "tags": [
+    "opensource",
+    "programming",
+    "ai",
+    "github"
+   ],
+   "formula": "#4",
+   "series": "Building dev-skills (47734)",
+   "human": 92,
+   "first_line": "I built dev-skills: nine agent skills for people who publish on dev.to."
+  },
+  {
+   "date": "2026-12-15",
+   "title": "One Square Root Cost Me 4 Round-Trips and 2,488 Tokens: Tracing It With Sentry",
+   "url": "https://dev.to/naheel0/one-square-root-cost-me-4-round-trips-and-2488-tokens-tracing-it-with-sentry-o7e",
+   "views": 10,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "devchallenge",
+    "sentrychallenge",
+    "dotnet",
+    "ai"
+   ],
+   "formula": "",
+   "series": "",
+   "human": 91,
+   "first_line": "This is a submission for the Sentry Agent Tracing Challenge"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "My Job Tracker Kept Telling Me to Reply to Myself",
+   "url": "https://dev.to/naheel0/my-job-tracker-kept-telling-me-to-reply-to-myself-442e",
+   "views": 23,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "mlhacks",
+    "devchallenge",
+    "hackathon",
+    "python"
+   ],
+   "formula": "#3",
+   "series": "",
+   "human": 91,
+   "first_line": "This is a submission for the MLH x DEV Writing Challenge"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "One DbContext, two databases: running the same .NET 8 API on SQL Server and PostgreSQL",
+   "url": "https://dev.to/naheel0/one-dbcontext-two-databases-running-the-same-net-8-api-on-sql-server-and-postgresql-cla",
+   "views": 70,
+   "reactions": 1,
+   "comments": 0,
+   "tags": [
+    "dotnet",
+    "entityframework",
+    "postgres",
+    "sqlserver"
+   ],
+   "formula": "#2",
+   "series": "",
+   "human": 89,
+   "first_line": "I have a .NET 8 API (catalog, JWT auth, cart, orders, Razorpay checkout, admin panel, Clean Architecture) that ran on SQL Server."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "I Built Molt After OpenClaw Forgot My PostgreSQL Decision",
+   "url": "https://dev.to/naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "views": 119,
+   "reactions": 2,
+   "comments": 30,
+   "tags": [
+    "openclawchallenge",
+    "devchallenge",
+    "ai",
+    "python"
+   ],
+   "formula": "#4",
+   "series": "",
+   "human": null,
+   "first_line": "I told OpenClaw not to use SQL Server. A week later, it recommended SQL Server again."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Why My Agent Memory Tool Won't Replace an Approved Rule",
+   "url": "https://dev.to/naheel0/why-my-agent-memory-tool-wont-replace-an-approved-rule-g2a",
+   "views": 59,
+   "reactions": 4,
+   "comments": 21,
+   "tags": [
+    "ai",
+    "opensource",
+    "python",
+    "showdev"
+   ],
+   "formula": "#5",
+   "series": "",
+   "human": 81,
+   "first_line": "On December 21 I published [Molt](https://dev.to/naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc), a local memory lifecycle tool for OpenClaw. It audits sessions, writes a project handoff, and turns corrections into rules (\"scars\") that you approve before the agent can recall them."
+  }
+ ],
+ "comments": [
+  {
+   "date": "2026-12-09",
+   "post": "startupcafe/in-a-world-of-standards-create-a-new-one-3h6",
+   "angle": "#3 follow-up (quote section 3.4)",
+   "words": 119,
+   "human_score": 86,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-11",
+   "post": "naheel0/verifying-the-payment-signature-isnt-enough-i-also-check-the-amount-4m4d",
+   "angle": "correction (reader found payment-purchase binding gap)",
+   "words": 106,
+   "human_score": 89,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-12",
+   "post": "naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
+   "angle": "answer (does fetch treat batch view jumps as artifacts: no, face value)",
+   "words": 109,
+   "human_score": 81,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-13",
+   "post": "naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
+   "angle": "answer + tip adopted (page_views_count verified, follower-at-publish fix, top-level @mention)",
+   "words": 114,
+   "human_score": 88,
+   "result": "replied top-level (1)"
+  },
+  {
+   "date": "2026-12-13",
+   "post": "galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2",
+   "angle": "third failure class (denominator from a different day; fixes shipped)",
+   "words": 153,
+   "human_score": 87,
+   "result": "commented top-level (1 reply)"
+  },
+  {
+   "date": "2026-12-13",
+   "post": "galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2",
+   "angle": "answer (no flush: pulls not counters, delta=0 row close)",
+   "words": 197,
+   "human_score": 88,
+   "result": "replied depth 2 (1)"
+  },
+  {
+   "date": "2026-12-13",
+   "post": "naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
+   "angle": "answer (all 7 under the 50-view floor; gate counts 1 of 10)",
+   "words": 92,
+   "human_score": 84,
+   "result": "replied depth 1 (1)"
+  },
+  {
+   "date": "2026-12-18",
+   "post": "sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "angle": "correction/addition + snippet (1200ms updateModelContext debounce; flushPendingSync)",
+   "words": 163,
+   "human_score": 81,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-18",
+   "post": "necoz/introducing-cometflow-ide-an-open-source-ai-development-workspace-built-for-developers-5490",
+   "angle": "addition + snippet (custom ollamaUrl already works; second AiProvider needs SSE vs NDJSON)",
+   "words": 160,
+   "human_score": 83,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-16",
+   "post": "akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+   "angle": "merged angle (CSS place-items center + exiftool -all= side-note + favourite snippet)",
+   "words": 124,
+   "human_score": 78,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-19",
+   "post": "sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "angle": "concession + revised fix (spec has no pre-turn host event; sync immediately on toggles, debounce only budget field)",
+   "words": 148,
+   "human_score": 79,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-19",
+   "post": "sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "angle": "accept PR request + scope (session.ts 2-column sync; PR #1 opened)",
+   "words": 108,
+   "human_score": 83,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-19",
+   "post": "akhourianmolkumar/im-13-and-my-free-snipping-tool-alternative-for-windows-can-now-search-text-inside-your-3ad2",
+   "angle": "addition + snippet + follow-up (trigram OCR line-wrap compact column; <3 char LIKE fallback)",
+   "words": 158,
+   "human_score": 83,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-19",
+   "post": "akhourianmolkumar/im-13-and-my-free-snipping-tool-alternative-for-windows-can-now-search-text-inside-your-3ad2",
+   "angle": "backfill gotcha + follow-up (existing rows need OCR re-strip/reinsert; first-run indexed/total; capture-time vs background OCR)",
+   "words": 97,
+   "human_score": 90,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-19",
+   "post": "akhourianmolkumar/im-13-and-my-free-snipping-tool-alternative-for-windows-can-now-search-text-inside-your-3ad2",
+   "angle": "background indexing tips (SQLite pending/indexed queue for resume; batch commits so Hub writes aren't blocked) + queue question",
+   "words": 95,
+   "human_score": 84,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-20",
+   "post": "sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "angle": "no-pressure reply + PR summary (one file, +8/-4, immediate sync, 1200 ms timer only on budget)",
+   "words": 67,
+   "human_score": 100,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-20",
+   "post": "necoz/welcome-to-our-new-necoz-secret-home-52f1",
+   "angle": "addition + question + invite (dev-members.json schema validated with is-kit; portfolio week collection; naheel.me)",
+   "words": 97,
+   "human_score": 86,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-20",
+   "post": "necoz/welcome-to-our-new-necoz-secret-home-52f1",
+   "angle": "thank-you + joined Necoz organization + portfolio-week commitment (naheel.me)",
+   "words": 49,
+   "human_score": 90,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-20",
+   "post": "necoz/welcome-to-our-new-necoz-secret-home-52f1",
+   "angle": "closing thank-you (cat joining Lounge + portfolios next week)",
+   "words": 25,
+   "human_score": 100,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-20",
+   "post": "akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+   "angle": "personal experience + complexity take (GameHub 20,357 hand-written LOC / 245 files; dual-provider ~270 lines harder than 7,508 lines of components)",
+   "words": 160,
+   "human_score": 90,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-21",
+   "post": "gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+   "angle": "addition + snippet (hasFocus + focusout.relatedTarget splits browser-chrome exit vs background-control focus when activeElement is BODY)",
+   "words": 127,
+   "human_score": 85,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-21",
+   "post": "varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+   "angle": "addition/citation (THREAT_MODEL_DETAILS.md: MIR-only proof, 4-line OOM body passes any ensures, binary built with no verdict)",
+   "words": 58,
+   "human_score": 78,
+   "result": "commented top-level (1 reply)"
+  },
+  {
+   "date": "2026-12-21",
+   "post": "varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+   "angle": "thanks + nuance (1-step MIR proof still real; front end, binary and spec are trusted parts)",
+   "words": 58,
+   "human_score": 85,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-21",
+   "post": "gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+   "angle": "reply addition (focusin + focusout trace shows next Tab target; distinguish transient BODY from focus escape)",
+   "words": 68,
+   "human_score": 76,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-22",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply answer + test (approve leaves old scar active; dup threshold 0.85; manual deactivate/update)",
+   "words": 177,
+   "human_score": 85,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply agreement + conflict UI design (block until pick; same-category active list; scope-only supersede; classifier only marks project scope on phrases like this project)",
+   "words": 185,
+   "human_score": 88,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply answer + test (reject keeps status only, no reason field; same correction re-detected as fresh candidate; find_duplicate skips rejected)",
+   "words": 175,
+   "human_score": 76,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply design (superseded status + superseded_by marker visible but demoted; current deactivate drops rule from recall entirely)",
+   "words": 186,
+   "human_score": 87,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+   "angle": "interpretation + personal experience (Molt rules come only from user messages) + follow-up test (paste injected note into user prompt)",
+   "words": 172,
+   "human_score": 83,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply agreement + two-tier conflict check (shared keyword or same keyword group different values; note-only otherwise)",
+   "words": 173,
+   "human_score": 82,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+   "angle": "monorepo edge case (GameHub-fullstack 6 .csproj + Next.js Frontend; no listed workspace markers) + manifest-count fallback + follow-up",
+   "words": 150,
+   "human_score": 89,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply to buzhonger (translated from Chinese; two-layer pointer vs full old text in recall; keep pointer only; archive lifetime question)",
+   "words": 143,
+   "human_score": 91,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-25",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply to ritamgit_alt (accept approve-with-note default; log nearby id in history.jsonl; flags only for keyword/engine hit; thank-you)",
+   "words": 102,
+   "human_score": 79,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-26",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply environment scope edge case (PostgreSQL production vs SQLite tests; both active rules; proposed environments metadata + project+environment recall)",
+   "words": 116,
+   "human_score": 91,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-26",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "reply environment precedence (PostgreSQL project default; SQLite test override; environment metadata; no deactivation)",
+   "words": 122,
+   "human_score": 91,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-26",
+   "post": "naheel0/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+   "angle": "closing reply (keep PostgreSQL fallback visible with test override; enjoyed discussion; tag when code lands)",
+   "words": 33,
+   "human_score": 95,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-26",
+   "post": "nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+   "angle": "TLA-TS boundary gap (model stops at review; preview/compare/install only in hand-written tests) + CLOSE/COMPARE snippet + what works",
+   "words": 208,
+   "human_score": 81,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-27",
+   "post": "akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
+   "angle": "verified site check (4 pages 200, unique titles, www to apex, 4 GitHub Pages IPs) + DNS mail gotcha (null MX, v=spf1 -all)",
+   "words": 122,
+   "human_score": 82,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-30",
+   "post": "shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+   "angle": "GameHub Razorpay check (ConfirmPaymentLinkAsync verifies link/amount/status; Payments unique on PurchaseId only, no unique RazorpayPaymentId) + unique index/idempotency backstop",
+   "words": 161,
+   "human_score": 82,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-30",
+   "post": "naheel0/why-my-agent-memory-tool-wont-replace-an-approved-rule-g2a",
+   "angle": "reply scope-mismatch test (project:game-hub vs gamehub falls back silently) + history cap + reject reason does not stop re-detection",
+   "words": 153,
+   "human_score": 78,
+   "result": "replied (1)"
+  },
+  {
+   "date": "2026-12-30",
+   "post": "necoz/changelog-bot-v100-is-here-1gcl",
+   "angle": "verified PR-specific contribution (#494, #495, #496, #498, #432) + no-AI/determinism + WHY evidence boundary",
+   "words": 131,
+   "human_score": 94,
+   "result": "commented top-level"
+  },
+  {
+   "date": "2026-12-31",
+   "post": "necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
+   "angle": "verified checker gaps (reference links and spaced targets pass; 4-backtick fence mask false positive) + 3 fixes",
+   "words": 112,
+   "human_score": 81,
+   "result": "commented top-level"
+  }
+ ],
+ "top_tags": [
+  [
+   "ai",
+   7
+  ],
+  [
+   "python",
+   5
+  ],
+  [
+   "devchallenge",
+   4
+  ],
+  [
+   "webdev",
+   3
+  ],
+  [
+   "showdev",
+   3
+  ],
+  [
+   "opensource",
+   3
+  ],
+  [
+   "dotnet",
+   3
+  ],
+  [
+   "productivity",
+   2
+  ],
+  [
+   "csharp",
+   2
+  ],
+  [
+   "programming",
+   2
+  ],
+  [
+   "hf26challenge",
+   1
+  ],
+  [
+   "aspdotnet",
+   1
+  ],
+  [
+   "security",
+   1
+  ],
+  [
+   "codenewbiestory",
+   1
+  ],
+  [
+   "codenewbie",
+   1
+  ],
+  [
+   "beginners",
+   1
+  ],
+  [
+   "nextjs",
+   1
+  ],
+  [
+   "a11y",
+   1
+  ],
+  [
+   "design",
+   1
+  ],
+  [
+   "react",
+   1
+  ],
+  [
+   "github",
+   1
+  ],
+  [
+   "sentrychallenge",
+   1
+  ],
+  [
+   "mlhacks",
+   1
+  ],
+  [
+   "hackathon",
+   1
+  ],
+  [
+   "entityframework",
+   1
+  ],
+  [
+   "postgres",
+   1
+  ],
+  [
+   "sqlserver",
+   1
+  ],
+  [
+   "openclawchallenge",
+   1
+  ]
+ ],
+ "skills": [
+  {
+   "slug": "dev-post",
+   "line": "Turn one raw idea into a full draft, three title options and a copy-ready block."
+  },
+  {
+   "slug": "dev-human",
+   "line": "Strip AI tells from a draft and score it against a human-sounding check."
+  },
+  {
+   "slug": "dev-comment",
+   "line": "Write a useful comment on someone else's post: three angles, one full comment."
+  },
+  {
+   "slug": "dev-reply",
+   "line": "Triage comments under your own post and draft the replies worth sending."
+  },
+  {
+   "slug": "dev-plan",
+   "line": "Build the week: what to post, which formula, and when to come back."
+  },
+  {
+   "slug": "dev-audit",
+   "line": "Post-mortem on published posts, ranked by engagement rate, not views."
+  },
+  {
+   "slug": "dev-learn",
+   "line": "Promote what earned attention, demote what didn't, only after ten audited posts."
+  },
+  {
+   "slug": "dev-profile",
+   "line": "Score a DEV profile out of 100 and rewrite the parts that lose points."
+  },
+  {
+   "slug": "dev-repurpose",
+   "line": "Turn a long asset into a DEV article with a canonical URL back to the source."
+  }
+ ],
+ "next": {
+  "title": "What 2026 taught me, and what 2027 owes it",
+  "lessons": [
+   {
+    "head": "Small repos count.",
+    "body": "The C# and SQL practice repos have no stars and never will. They are also the reason the 2026 graph has 363 active days."
+   },
+   {
+    "head": "Write when the workflow hurts.",
+    "body": "dev-skills and Molt both started as fixes for my own workflow. The posts that did best were the ones where I could point at the problem."
+   },
+   {
+    "head": "The loop is not finished.",
+    "body": "The learning loop waited all year for ten audited posts. The formula weights are still all 1.0, which is the honest state of the experiment."
+   }
+  ],
+  "goals": [
+   "Run dev-skills through a full ten-post audit and let the data change something, not just the notes.",
+   "Get FarmClaim and Molt in front of a real first user.",
+   "Write about what broke, not only what shipped.",
+   "Take one week off the commit graph."
+  ]
+ }
+}
