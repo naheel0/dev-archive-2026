@@ -4,6 +4,8 @@ A personal archive of my 2026: 3,663 GitHub contributions, 2,400 commits, 13 DEV
 
 Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30).
 
+**Submission post:** [The 2026 Archive: My Year, Rebuilt From My Own Logs](https://dev.to/naheel0/the-2026-archive-my-year-rebuilt-from-my-own-logs-2k48)
+
 > **Live:** https://naheel0.github.io/dev-archive-2026/
 
 ![The 2026 Archive](screenshots/cover.png)
