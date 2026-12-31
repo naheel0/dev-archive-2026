@@ -3,7 +3,7 @@ DEV submission draft (not published yet).
 
 Before publishing:
 1. Create the public repo and deploy the site (see README.md).
-2. Replace YOUR-LIVE-URL and confirm the repo URL below.
+2. Replace https://naheel0.github.io/dev-archive-2026/ and confirm the repo URL below.
 3. Upload screenshots/cover.png as the cover image.
 4. Read once for anything that does not sound like you.
 -->
@@ -19,7 +19,7 @@ cover_image: https://raw.githubusercontent.com/naheel0/dev-archive-2026/main/scr
 
 ## What I Built
 
-[The 2026 Archive](YOUR-LIVE-URL) is a single page that keeps my whole year: 3,663 GitHub contributions, 2,400 commits, 13 DEV posts, 42 comments I wrote on other people's posts and 148 stars on dev-skills.
+[The 2026 Archive](https://naheel0.github.io/dev-archive-2026/) is a single page that keeps my whole year: 3,663 GitHub contributions, 2,400 commits, 13 DEV posts, 42 comments I wrote on other people's posts and 148 stars on dev-skills.
 
 It has six sections:
 
@@ -34,9 +34,9 @@ The year was not loud for most of it. I published my first DEV post on 29 Octobe
 
 ## Demo
 
-Live: **YOUR-LIVE-URL**
+Live: **https://naheel0.github.io/dev-archive-2026/**
 
-Screenshots (desktop and mobile) are in [`screenshots/`](https://github.com/naheel0/dev-archive-2026/tree/main/screenshots). The merged data behind the page is public at [`/data.json`](YOUR-LIVE-URL/data.json).
+Screenshots (desktop and mobile) are in [`screenshots/`](https://github.com/naheel0/dev-archive-2026/tree/main/screenshots). The merged data behind the page is public at [`/data.json`](https://naheel0.github.io/dev-archive-2026//data.json).
 
 ## Code
 
@@ -82,4 +82,4 @@ None. I am only submitting for the overall winner spots.
 
 ---
 
-*Built solo for the DEV New Year Challenge. The archive is at YOUR-LIVE-URL and the source is at [naheel0/dev-archive-2026](https://github.com/naheel0/dev-archive-2026).*
+*Built solo for the DEV New Year Challenge. The archive is at https://naheel0.github.io/dev-archive-2026/ and the source is at [naheel0/dev-archive-2026](https://github.com/naheel0/dev-archive-2026).*

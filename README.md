@@ -4,8 +4,7 @@ A personal archive of my 2026: 3,663 GitHub contributions, 2,400 commits, 13 DEV
 
 Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30).
 
-> **Live:** replace this line with your deployed URL after the first deploy.
-> GitHub Pages default: `https://naheel0.github.io/dev-archive-2026/`
+> **Live:** https://naheel0.github.io/dev-archive-2026/
 
 ![The 2026 Archive](screenshots/cover.png)
 
