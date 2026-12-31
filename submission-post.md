@@ -19,7 +19,7 @@ cover_image: https://img.naheel.me/img/new-year-2026-archive-cover.png
 
 ## What I Built
 
-[The 2026 Archive](https://naheel0.github.io/dev-archive-2026/) is a single page that keeps my whole year: 3,663 GitHub contributions, 2,400 commits, 13 DEV posts, 42 comments I wrote on other people's posts and 148 stars on dev-skills.
+[The 2026 Archive](https://archive.naheel.me/) is a single page that keeps my whole year: 3,663 GitHub contributions, 2,400 commits, 13 DEV posts, 42 comments I wrote on other people's posts and 148 stars on dev-skills.
 
 It has six sections:
 
@@ -34,7 +34,7 @@ The year was not loud for most of it. I published my first DEV post on 29 Octobe
 
 ## Demo
 
-Live: **https://naheel0.github.io/dev-archive-2026/**
+Live: **https://archive.naheel.me/**
 
 ![The 2026 Archive hero: 3,663 contributions, 2,400 commits, 13 posts and 148 stars](https://img.naheel.me/img/archive-2026-desktop-hero.png)
 
@@ -92,4 +92,4 @@ None. I am only submitting for the overall winner spots.
 
 ---
 
-*Built solo for the DEV New Year Challenge. The archive is at https://naheel0.github.io/dev-archive-2026/ and the source is at [naheel0/dev-archive-2026](https://github.com/naheel0/dev-archive-2026).*
+*Built solo for the DEV New Year Challenge. The archive is at https://archive.naheel.me/ and the source is at [naheel0/dev-archive-2026](https://github.com/naheel0/dev-archive-2026).*
