@@ -381,11 +381,15 @@ def main() -> None:
     sources_html = "".join(f"<li>{esc(s)}</li>" for s in content["colophon"]["sources"])
     who = content["who"]
 
+    pulled_at = load("meta.json").get("fetched_at", "")
+    pulled = (datetime.fromisoformat(pulled_at).astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+              if pulled_at else "unknown")
+
     page_title = f"{who['title']} — {who['name']} (@{who['handle']})"
     description = who["tagline"] + f" {num(contrib['totalContributions'])} contributions, {num(contrib['totalCommitContributions'])} commits, {len(posts)} DEV posts and {dev_skills['stars']} stars in 2026."
 
     model = {
-        "meta": {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "snapshot": SNAPSHOT, "year": YEAR},
+        "meta": {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "fetched_at": pulled_at, "snapshot": SNAPSHOT, "year": YEAR},
         "stats": {
             "contributions": contrib["totalContributions"], "commits": contrib["totalCommitContributions"],
             "pull_requests": contrib["totalPullRequestContributions"], "issues": contrib["totalIssueContributions"],
@@ -464,6 +468,7 @@ def main() -> None:
         devto=esc(who["links"]["devto"]),
         site=esc(who["links"]["site"]),
         snapshot=SNAPSHOT,
+        pulled=esc(pulled),
         generated=datetime.now(timezone.utc).strftime("%d %b %Y"),
         next_title=esc(content["next"]["title"]),
     )
@@ -686,6 +691,7 @@ HTML_TEMPLATE = """<!doctype html>
       <div class="footer__col">
         <span class="footer__label">Sources</span>
         <ul>{sources}</ul>
+        <p class="footer__pulled">Data pulled {pulled}</p>
       </div>
       <div class="footer__col footer__col--links">
         <span class="footer__label">Elsewhere</span>

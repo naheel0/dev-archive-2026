@@ -10,6 +10,7 @@ import json
 import re
 import sys
 from html.parser import HTMLParser
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -89,6 +90,17 @@ def main() -> None:
                   "fonts/instrument-serif-latin.woff2", "fonts/instrument-serif-italic-latin.woff2",
                   "fonts/google-sans-flex-latin.woff2", "fonts/google-sans-code-latin.woff2"):
         assert (SITE / asset).exists() and (SITE / asset).stat().st_size > 0, f"missing asset {asset}"
+
+    # nav snapshot label and colophon pull time must tell the same story
+    snap_text = re.search(r'SNAPSHOT = "([^"]+)"',
+                          (ROOT / "scripts" / "build.py").read_text(encoding="utf-8")).group(1)
+    pulled_at = json.loads((ROOT / "data" / "meta.json").read_text(encoding="utf-8")).get("fetched_at")
+    assert pulled_at, "data/meta.json has no fetched_at"
+    snap_date = datetime.strptime(snap_text, "%d %B %Y").date()
+    pulled_date = datetime.fromisoformat(pulled_at).date()
+    assert abs((snap_date - pulled_date).days) <= 1, \
+        f"snapshot label {snap_text} disagrees with pulled {pulled_at} by more than a day"
+    assert pulled_date.strftime("%Y-%m-%d") in html, "pull date missing from the page"
 
     print(f"check ok: {len(ext)} external links, {len(c.ids)} anchors, {len(model['posts'])} posts, {len(model['heatmap'])} days")
 
